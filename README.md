@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&height=32&lines=software+engineering;one+commit+at+a+time;exploring+systems+from+the+inside+out" alt="software engineering" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&height=32&lines=building+things+that+matter;open+source+enthusiast;always+curious" alt="building things that matter" />
 </p>
 
 I'm a software developer who enjoys **designing, building, and shipping software.**
